@@ -1,6 +1,6 @@
 # Proyecto RAG con LangChain
 
-![Vista previa del proyecto](image.png)
+![Vista previa del proyecto](screenshots/image.png)
 
 Una aplicación mínima de Generación Aumentada por Recuperación (RAG) que sigue el tutorial de LangChain. Incluye:
 
